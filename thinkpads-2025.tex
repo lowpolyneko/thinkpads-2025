@@ -1,0 +1,288 @@
+\documentclass{beamer}
+
+\usepackage{svg}
+
+\usetheme{Boadilla}
+
+% Title
+\title{ThinkPads!}
+\author{Ethan Wong}
+\date{November 20th, 2025}
+\institute{Argonne National Laboratory}
+
+\begin{document}
+\begin{frame}
+	\titlepage
+\end{frame}
+
+\section{About Me}
+\begin{frame}{About Me}
+	\begin{columns}
+		\begin{column}{0.5\textwidth}
+			\begin{itemize}
+				\item {\Large Ethan Wong}
+				\item Contact:
+					\href{mailto:ewong@anl.gov}{\texttt{ewong@anl.gov}}
+				\item Post Baccalaureate Appointee
+					\pause
+					\begin{itemize}
+						\item High-performance computing
+							\pause
+						\item Distributed
+							systems\footnote{particularly
+							commodity clusters}
+							\pause
+						\item Systems performance
+							\pause
+						\item Concurrency and parallelism
+							\pause
+					\end{itemize}
+				\item Personal Interests
+					\pause
+					\begin{itemize}
+						\item NixOS user
+							\pause
+						\item FOSS contributor
+							\pause
+						\item Homelabber
+							\pause
+						\item VR enthusiast
+							\pause
+						\item Rhythm game enjoyer
+							\pause
+					\end{itemize}
+				\item Ex-LUG president
+					\pause
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.25\textwidth}
+			\begin{figure}
+				\centering
+				\includegraphics[width=\textwidth,angle=270]{homelab.jpg}
+				\caption{My Homelab}
+			\end{figure}
+			\pause
+		\end{column}
+		\begin{column}{0.25\textwidth}
+			\begin{figure}
+				\centering
+				\includegraphics[width=\textwidth,angle=270]{cat.jpg}
+				\caption{Claudia}
+			\end{figure}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\section{ThinkPads?}
+\begin{frame}{Overview}
+	\tableofcontents
+\end{frame}
+
+\subsection{What?}
+\begin{frame}
+	So. \pause I have a bit of a problem...\pause
+
+	I own \textit{too} many ThinkPads.\pause
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.75\textwidth]{collection.jpg}
+		\caption{Current Collection (downsized)}
+	\end{figure}
+\end{frame}
+
+\begin{frame}{What?}
+	\begin{columns}
+		\begin{column}{0.5\textwidth}
+			What are ThinkPads?\pause
+
+			\begin{block}{Definition}
+				ThinkPads are a line of \textit{business
+				laptops} manufactured by Lenovo\footnote{and
+				formerly IBM}. They have been in production
+				since 1992!
+			\end{block}
+		\end{column}
+		\pause
+		\begin{column}{0.5\textwidth}
+			\begin{figure}
+				\centering
+				\includesvg[width=0.8\textwidth]{logo.svg}
+				\caption{Current Logo}
+			\end{figure}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\subsection{Why?}
+\begin{frame}{Why?}
+	Why are these laptops so special?\pause
+
+	\begin{columns}
+		\begin{column}{0.5\textwidth}
+			\begin{itemize}
+				\item They're ubiquitous!
+					\pause
+					\begin{itemize}
+						\item Businesses buy these in droves
+							\pause
+						\item Built to be reliable and \underline{repairable} for its
+							lifespan
+							\pause
+						\item Businesses offload these in droves :3
+							\pause
+							\begin{itemize}
+								\item Cheap!!!!
+									\pause
+								\item and easy to find good condition liquidations...
+									\pause
+							\end{itemize}
+					\end{itemize}
+				\item Linux support is first-class
+					\pause
+				\item They're durable!
+					\pause
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\begin{figure}
+				\centering
+				\includegraphics[width=\textwidth]{fire.jpg}
+				\caption{Survives House Fires}
+			\end{figure}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{Repairability}
+	ThinkPads, particularly older generations, are extremely repairable.\pause
+
+	\begin{itemize}
+		\item Socketed CPUs
+			\pause
+		\item Socketed RAM
+			\pause
+		\item Replaceable SSDs/CD drives/HDDs
+			\pause
+		\item Replaceable WiFi cards
+			\pause
+		\item Hot-swap keyboard
+			\pause
+			\begin{itemize}
+				\item screen
+				\item trackpad
+			\end{itemize}
+			\pause
+		\item Detachable battery!
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Quality of Life}
+	In addition...
+	
+	\begin{itemize}
+		\item Good port selection!
+			\pause
+			\begin{itemize}
+				\item USB-A
+				\item DisplayPort/HDMI
+				\item SD Card
+				\item Ethernet
+				\item VGA
+				\item Serial
+			\end{itemize}
+			\pause
+		\item IMO the best keyboard in any laptop
+			\pause
+		\item TrackPoint\texttrademark
+	\end{itemize}
+\end{frame}
+
+\section{History by Example}
+\begin{frame}{Pre-Lenovo}
+	Up until 2005, IBM manufactured ThinkPads as part of their PC hardware
+	division.
+	\pause
+
+	\begin{figure}
+		\centering
+		\includegraphics[width=0.4\textwidth]{butterfly.png}
+		\caption{ThinkPad 701C}
+	\end{figure}
+	\pause
+	
+	Then, IBM sold their PC hardware division to Lenovo, who has been producing
+	ThinkPads since.
+\end{frame}
+
+\begin{frame}{New(-er) Generations}
+	\begin{center}
+		{\Huge Showcase!}
+	\end{center}
+\end{frame}
+
+\section{Hardware Modding}
+\begin{frame}{Modding}
+	\pause
+	\begin{itemize}
+		\item Older models can flash a custom BIOS\footnote{sometimes FOSS!}
+			\pause
+		\item 1080p screen mod
+			\pause
+		\item Keyboard swaps
+			\pause
+		\item Trackpad swaps
+			\pause
+		\item Custom motherboards (and even entire machines!)
+			\pause
+			\begin{itemize}
+				\item Chinese modders (51nb) have developed custom motherboards
+					with new Intel CPUs for old-generation ThinkPads
+			\end{itemize}
+	\end{itemize}
+\end{frame}
+
+\section{Procurement}
+\begin{frame}{Procurement}
+	\pause
+	\url{https://www.ebay.com}
+\end{frame}
+
+\begin{frame}{Closing Remarks}
+	\begin{center}
+		{\Huge Thank you!}
+
+		\textit{I'll stick around to chat afterwards...}
+	\end{center}
+\end{frame}
+
+\begin{frame}{Closing Remarks}
+	\begin{columns}
+		\begin{column}{0.5\textwidth}
+			\textbf{Officers}
+			\begin{figure}
+				\centering
+				\includegraphics[width=0.60\textwidth]{officers.png}
+			\end{figure}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			The information in this presentation will be made
+			available\footnotemark on the LUG website!\\
+			\url{https://lug.cs.uic.edu}
+
+			\bigskip
+			Join the LUG Discord!
+
+			\begin{figure}
+				\centering
+				\includesvg[width=0.5\textwidth]{lug-discord.svg}
+				\caption{\url{https://discord.gg/NgxTR7PX5e}}
+			\end{figure}
+		\end{column}
+	\end{columns}
+
+	\footnotetext{sooner or later}
+\end{frame}
+
+\end{document}
+
+% vim: tw=80:ts=4:sw=4:noexpandtab:spell:

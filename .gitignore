@@ -1,0 +1,15 @@
+thinkpads-2025.handout.tex
+*.pdf
+*.log
+*.aux
+*.out
+*.nav
+*.snm
+*.toc
+*.vrb
+*.fdb_latexmk
+*.fls
+_minted-*/
+svg-inkscape/
+.envrc
+.direnv/
